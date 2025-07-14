@@ -43,8 +43,8 @@
 # resize-overlay-duration = 4s 200ms
 background-opacity = 0.64
 background-blur = true
-font-family = "Martian Mono"
-font-size = 14
+font-family = "MartianMono Nerd Font"
+font-size = 16
 adjust-cell-height = 20%
 window-decoration = "none"
 maximize
