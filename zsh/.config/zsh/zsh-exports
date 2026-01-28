@@ -24,11 +24,3 @@ if [ -d "$FNM_PATH" ]; then
 eval "$(fnm env --use-on-cd --shell zsh)"
 fi
 
-# ROS Jazzy
-# source $HOME/ros/jazzy/install/setup.zsh
-# export ROS_DOMAIN_ID=19
-# source /usr/share/colcon_argcomplete/hook/colcon-argcomplete.zsh
-# export LC_NUMERIC="en_US.UTF-8"
-# eval "$(register-python-argcomplete ros2)"
-# eval "$(register-python-argcomplete colcon)"
-

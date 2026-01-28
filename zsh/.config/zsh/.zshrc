@@ -78,8 +78,8 @@ autoload edit-command-line; zle -N edit-command-line
 
 # Environment variables set everywhere
 export EDITOR="nvim"
-export TERMINAL="gnome-terminal"
-export BROWSER="chrome"
+export TERMINAL="ghostty"
+export BROWSER="brave"
 
 # For QT Themes
 # export QT_QPA_PLATFORMTHEME=qt5ct
@@ -89,6 +89,5 @@ export BROWSER="chrome"
 # swap escape and caps
 # setxkbmap -option caps:swapescape
 
-fastfetch
 
 
